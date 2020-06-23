@@ -1,0 +1,1 @@
+![](https://search.naver.com/search.naver?where=image&sm=tab_jum&query=spring+boot+actuator#imgId=wwwhttps%3A%2F%2Fwww.slideshare.net%2Fchoong83%2Fspring-boot-actuator-69969489_1853088989&vType=rollout)
